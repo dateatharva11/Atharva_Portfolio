@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <radialGradient id="g" cx="50.0%" cy="52.5%" r="62%">
+      <stop offset="0" stop-color="#9B7BFF" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#9B7BFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-1200" y="-800" width="3600" height="2400">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="#0D1528"/>
+  <rect width="1200" height="800" fill="url(#g)"/>
+
+  <path d="M150 600 L1050 600" stroke="#9B7BFF" stroke-width="16" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="150" cy="600" r="30" fill="#0D1528" stroke="#9B7BFF" stroke-width="12"/><circle cx="1050" cy="600" r="30" fill="#0D1528" stroke="#9B7BFF" stroke-width="12"/>
+  <polygon points="330,528.68 384,560 330,591.32 276,560" fill="#B9A4FF"/><polygon points="276,560 330,591.32 330,645.32 276,614" fill="#5B43B8"/><polygon points="384,560 330,591.32 330,645.32 384,614" fill="#7A60E0"/><polygon points="465,528.68 519,560 465,591.32 411,560" fill="#B9A4FF"/><polygon points="411,560 465,591.32 465,645.32 411,614" fill="#5B43B8"/><polygon points="519,560 465,591.32 465,645.32 519,614" fill="#7A60E0"/><polygon points="600,528.68 654,560 600,591.32 546,560" fill="#FFC93C"/><polygon points="546,560 600,591.32 600,645.32 546,614" fill="#5B43B8"/><polygon points="654,560 600,591.32 600,645.32 654,614" fill="#7A60E0"/><polygon points="735,528.68 789,560 735,591.32 681,560" fill="#B9A4FF"/><polygon points="681,560 735,591.32 735,645.32 681,614" fill="#5B43B8"/><polygon points="789,560 735,591.32 735,645.32 789,614" fill="#7A60E0"/><polygon points="870,528.68 924,560 870,591.32 816,560" fill="#B9A4FF"/><polygon points="816,560 870,591.32 870,645.32 816,614" fill="#5B43B8"/><polygon points="924,560 870,591.32 870,645.32 924,614" fill="#7A60E0"/><rect x="372" y="592" width="50" height="14" rx="7" fill="#E7ECF5" opacity="0.7"/><rect x="507" y="592" width="50" height="14" rx="7" fill="#E7ECF5" opacity="0.7"/><rect x="642" y="592" width="50" height="14" rx="7" fill="#E7ECF5" opacity="0.7"/><rect x="777" y="592" width="50" height="14" rx="7" fill="#E7ECF5" opacity="0.7"/>
+  <g transform="translate(600 420)" filter="url(#glow)">
+    <path d="M-230 40 L-200 -20 Q-180 -60 -130 -70 L-70 -120 Q-50 -135 -20 -135 L110 -135 Q150 -135 175 -105 L215 -60 Q245 -55 245 -20 L245 40 Z" fill="#9B7BFF"/>
+    <path d="M-50 -110 L-10 -115 L-10 -70 L-115 -70 Z M10 -115 L100 -115 Q125 -115 140 -95 L160 -70 L10 -70 Z" fill="#0D1528" opacity="0.85"/>
+  </g>
+  <circle cx="440" cy="465" r="52" fill="#0D1528" stroke="#E7ECF5" stroke-width="14"/>
+  <circle cx="760" cy="465" r="52" fill="#0D1528" stroke="#E7ECF5" stroke-width="14"/>
+  <circle cx="440" cy="465" r="14" fill="#FFC93C"/><circle cx="760" cy="465" r="14" fill="#FFC93C"/>
+
+</svg>

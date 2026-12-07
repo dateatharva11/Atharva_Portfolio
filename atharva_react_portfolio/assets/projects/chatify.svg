@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <radialGradient id="g" cx="63.3%" cy="52.5%" r="62%">
+      <stop offset="0" stop-color="#FF6B8B" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#FF6B8B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-1200" y="-800" width="3600" height="2400">
+      <feGaussianBlur stdDeviation="9" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" fill="#0D1528"/>
+  <rect width="1200" height="800" fill="url(#g)"/>
+
+  <path d="M190 190 h420 a44 44 0 0 1 44 44 v150 a44 44 0 0 1 -44 44 h-300 l-90 70 v-70 h-30 a44 44 0 0 1 -44 -44 v-150 a44 44 0 0 1 44 -44z" fill="#17223A" stroke="#2A3A5C" stroke-width="4"/>
+  <rect x="226" y="240" width="300" height="16" rx="8" fill="#E7ECF5" opacity="0.85"/><rect x="226" y="280" width="370" height="16" rx="8" fill="#2A3A5C"/><rect x="226" y="320" width="220" height="16" rx="8" fill="#2A3A5C"/>
+  <path d="M580 360 h380 a44 44 0 0 1 44 44 v120 a44 44 0 0 1 -44 44 h-20 v70 l-90 -70 h-270 a44 44 0 0 1 -44 -44 v-120 a44 44 0 0 1 44 -44z" fill="#FF6B8B" filter="url(#glow)"/>
+  <circle cx="690" cy="464" r="18" fill="#0D1528"/><circle cx="770" cy="464" r="18" fill="#0D1528"/><circle cx="850" cy="464" r="18" fill="#0D1528"/>
+  <g transform="translate(1000 200)">
+    <circle r="78" fill="#17223A" stroke="#FFC93C" stroke-width="8" filter="url(#glow)"/>
+    <rect x="-34" y="-8" width="68" height="54" rx="10" fill="#FFC93C"/>
+    <path d="M-20 -8 v-18 a20 20 0 0 1 40 0 v18" fill="none" stroke="#FFC93C" stroke-width="10"/>
+  </g>
+  <rect x="190" y="560" width="120" height="48" rx="24" fill="none" stroke="#FF6B8B" stroke-width="5"/><rect x="220" y="578" width="60" height="12" rx="6" fill="#FF6B8B"/>
+  <rect x="330" y="560" width="150" height="48" rx="24" fill="none" stroke="#2A3A5C" stroke-width="5"/><rect x="360" y="578" width="90" height="12" rx="6" fill="#2A3A5C"/>
+
+</svg>
