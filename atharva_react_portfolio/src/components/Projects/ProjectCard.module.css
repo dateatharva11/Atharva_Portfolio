@@ -40,7 +40,7 @@
   color: var(--slate);
 }
 
-.award {
+.badge {
   align-self: flex-start;
   margin-top: 12px;
   padding: 4px 10px 2px;

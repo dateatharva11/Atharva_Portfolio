@@ -10,7 +10,7 @@ const GitHubIcon = () => (
 );
 
 export const ProjectCard = ({
-  project: { title, imageSrc, description, skills, source, award },
+  project: { title, imageSrc, description, skills, source, badge },
   index = 0,
 }) => {
   return (
@@ -26,7 +26,7 @@ export const ProjectCard = ({
       <div className={styles.body}>
         <h3 className={styles.title}>{title}</h3>
         <p className={styles.description}>{description}</p>
-        {award && <span className={styles.award}>{award}</span>}
+        {badge && <span className={styles.badge}>{badge}</span>}
         <ul className={styles.skills} aria-label="Built with">
           {skills.map((skill) => (
             <li key={skill} className={styles.skill}>
@@ -34,10 +34,13 @@ export const ProjectCard = ({
             </li>
           ))}
         </ul>
-        <a href={source} className={styles.link}>
-          <GitHubIcon />
-          Source
-        </a>
+        {/* Some projects (like client work) have no public repo, so the link is optional */}
+        {source && (
+          <a href={source} className={styles.link}>
+            <GitHubIcon />
+            Source
+          </a>
+        )}
       </div>
     </li>
   );

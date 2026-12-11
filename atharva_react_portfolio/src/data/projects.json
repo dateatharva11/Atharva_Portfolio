@@ -1,64 +1,71 @@
 [
   {
     "title": "WanderGuide",
-    "imageSrc": "projects/wanderguide.png",
+    "imageSrc": "projects/wanderguide.svg",
     "description": "The AI-powered travel planner using NextJS, Gemini, Vertex AI, and MongoDB for real-time, personalized itinerary generation and semantic search",
     "skills": ["NextJS", "Vertex AI", "MongoDB", "Docker"],
     "source": "https://github.com/dateatharva11/WanderGuide-Public"
   },
   {
     "title": "Revvo: Mall Store Finder",
-    "imageSrc": "projects/revvo_project.png",
+    "imageSrc": "projects/revvo.svg",
     "description": "Revvo is your smart shopping friend, transforming the way you navigate malls",
     "skills": ["React Native", "Appwrite", "Google Cloud", "Tailwind CSS"],
     "source": "https://github.com/dateatharva11/revvo",
-    "award": "Most Innovative Project, WICS Hackathon 2025"
+    "badge": "Most Innovative Project, WICS Hackathon 2025"
+  },
+  {
+    "title": "Auto BIM Route AI Mobile Application",
+    "imageSrc": "projects/auto-bim-route.svg",
+    "description": "A React Native mobile client for Auto BIM Route that renders JSON-based BIM layouts, electrical components, and routing paths on-site.",
+    "skills": ["React Native", "JavaScript", "AWS", "Expo"],
+    "badge": "Capstone Project"
   },
   {
     "title": "IPL RAG Chatbot",
-    "imageSrc": "projects/iplgpt_rag.png",
+    "imageSrc": "projects/ipl-rag-chatbot.svg",
     "description": "A RAG based chatbot for recent Indian Premier League (IPL) cricket tournament data",
     "skills": ["LangChain", "NextJS", "NodeJS", "TypeScript", "OpenAI"],
     "source": "https://github.com/dateatharva11/IPL-RAG-Chatbot"
   },
   {
     "title": "BlockWheels: A Peer to Peer Ridesharing Network",
-    "imageSrc": "projects/blockchain_project.jpg",
+    "imageSrc": "projects/blockwheels.svg",
     "description": "A smartphone application for ride-sharing services using Blockchain Technology",
     "skills": ["React Native", "NodeJS", "MongoDB", "Ethereum"],
     "source": "https://github.com/dateatharva11/BlockWheels"
   },
   {
     "title": "Agile/LEAN Metrics Calculator",
-    "imageSrc": "projects/agile_project.jpg",
+    "imageSrc": "projects/agile-metrics.svg",
     "description": "A software to calculate Agile metrics with functionalities like metric selection, computation and visualization",
     "skills": ["React", "SpringBoot", "Scrum", "Kanban"],
     "source": "https://github.com/kkartik12/SER516-Team-Denver"
   },
   {
     "title": "Chatify",
-    "imageSrc": "projects/chat_project.jpg",
+    "imageSrc": "projects/chatify.svg",
     "description": "A real-time chat application with multiple rooms and private chat feature for users to engage in private conversations",
     "skills": ["React", "Express", "MongoDB", "Expo"],
     "source": "https://github.com/dateatharva11/Chatify-app"
   },
   {
     "title": "IPL Insights: Data Integration and Analysis",
-    "imageSrc": "projects/ipl_insights.jpg",
+    "imageSrc": "projects/ipl-insights.svg",
     "description": "A semantic ontology framework integrating IPL cricket data for performance analysis with efficient querying",
     "skills": ["React", "Flask", "OWL", "SPARQL"],
     "source": "https://github.com/mdeshp11/SER531-Group-7-Data-Integration-Project"
   },
   {
     "title": "Forbidden Vaults: Single-Player Puzzle Game",
-    "imageSrc": "projects/forbidden_vaults.jpg",
+    "imageSrc": "projects/forbidden-vaults.svg",
     "description": "A Unity-based puzzle game featuring procedurally generated dungeons, intricate systems, and dynamic gameplay mechanics",
     "skills": ["Unity", "C#"],
     "source": "https://github.com/Kushagra1480/SER594_ForbiddenVaults"
   },
   {
     "title": "NAAV Programming Language",
-    "imageSrc": "projects/naav_project.jpg",
+    "imageSrc": "projects/naav.svg",
     "description": "A user-friendly programming language called NAAV with interpreter made of tokenizer, parser and evaluator",
     "skills": ["SWI Prolog", "Python", "PySwip", "GitHub"],
     "source": "https://github.com/atharva-date/SER502-NAAV-Team17"
