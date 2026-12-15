@@ -16,14 +16,6 @@
     "imageSrc": "history/pervaziv.jpeg"
   },
   {
-    "role": "Software Developer - Capstone Project",
-    "organisation": "Auto BIM Route AI",
-    "location": "Tempe, AZ, USA",
-    "startDate": "Jan, 2025",
-    "endDate": "May, 2025",
-    "imageSrc": "history/autobimroute.jpg"
-  },
-  {
     "role": "Graduate Services Assistant",
     "organisation": "Arizona State University",
     "location": "Tempe, AZ, USA",
@@ -32,7 +24,7 @@
     "imageSrc": "history/ASU.png"
   },
   {
-    "role": "Consultant",
+    "role": "Consultant (Development Engineer)",
     "organisation": "LTIMindtree",
     "location": "Mumbai, MH, India",
     "startDate": "Jun, 2021",
