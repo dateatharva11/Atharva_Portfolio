@@ -110,5 +110,21 @@
   {
     "title": "LangChain",
     "imageSrc": "skills/langchain.png"
+  },
+  {
+    "title": "Claude Code",
+    "imageSrc": "skills/claude.svg"
+  },
+  {
+    "title": "Cursor",
+    "imageSrc": "skills/cursor.svg"
+  },
+  {
+    "title": "Replit",
+    "imageSrc": "skills/replit.svg"
+  },
+  {
+    "title": "Grok",
+    "imageSrc": "skills/grok.svg"
   }
 ]
