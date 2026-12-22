@@ -1,39 +1,82 @@
-/* Design tokens: a night transit map (default) and a daytime signage theme. */
+/* Design tokens: a night transit map (default) and a daytime porcelain theme.
+   Surfaces are built like enamel signage: a lit top edge, a hairline border and layered shadows. */
 
 :root,
 :root[data-theme="dark"] {
-  --bg: #0A1020;
-  --surface: #111A2D;
-  --surface-2: #17223A;
-  --ink: #E7ECF5;
-  --slate: #8E9BB3;
-  --rule: #22304A;
-  --track: #1C2942;
-  --route: #4D7CFF;
-  --glow: rgba(77, 124, 255, 0.55);
-  --signal: #FFC93C;
-  --signal-glow: rgba(255, 201, 60, 0.5);
-  --signal-ink: #16202E;
-  --tile: #E9EEF5;
-  --nav-bg: rgba(10, 16, 32, 0.78);
+  --bg: #070B16;
+  --surface: #0F1729;
+  --surface-2: #151F36;
+  --surface-sheen: rgba(255, 255, 255, 0.035);
+  --edge-light: rgba(255, 255, 255, 0.07);
+  --ink: #EEF2F9;
+  --slate: #8D99B1;
+  --rule: rgba(148, 170, 220, 0.14);
+  --rule-strong: rgba(148, 170, 220, 0.28);
+  --track: #1A2540;
+
+  --route: #5B83FF;
+  --route-deep: #3A5BEA;
+  --route-grad: linear-gradient(135deg, #7E9DFF 0%, #4C70F7 50%, #3352DC 100%);
+  --glow: rgba(91, 131, 255, 0.45);
+
+  --signal: #FFCF5C;
+  --gold-grad: linear-gradient(135deg, #FFE7A8 0%, #FFCB4D 45%, #E09A2C 100%);
+  --signal-glow: rgba(255, 201, 74, 0.45);
+  --signal-ink: #1F1606;
+  --silver-grad: linear-gradient(135deg, #F4F7FC 0%, #B7C2D6 55%, #8793AB 100%);
+
+  --title-grad: linear-gradient(180deg, #FFFFFF 10%, #AEBBD6 100%);
+  --contact-grad:
+    radial-gradient(60% 90% at 85% 10%, rgba(255, 207, 92, 0.22), transparent 60%),
+    linear-gradient(135deg, #3556E8 0%, #2338B8 45%, #160F5C 100%);
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 28px -16px rgba(0, 0, 0, 0.7);
+  --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.35), 0 30px 60px -24px rgba(0, 0, 0, 0.85);
+  --ambient-1: rgba(77, 124, 255, 0.20);
+  --ambient-2: rgba(255, 190, 80, 0.08);
+  --grain-opacity: 0.07;
+
+  --tile: #EEF2F8;
+  --nav-bg: rgba(7, 11, 22, 0.6);
   color-scheme: dark;
 }
 
 :root[data-theme="light"] {
-  --bg: #E9ECEF;
-  --surface: #F6F8FA;
-  --surface-2: #FFFFFF;
-  --ink: #16202E;
-  --slate: #556172;
-  --rule: #C9CFD6;
-  --track: #D3D9E0;
-  --route: #1F4FD1;
-  --glow: rgba(31, 79, 209, 0.25);
-  --signal: #FFC93C;
-  --signal-glow: rgba(255, 201, 60, 0.35);
-  --signal-ink: #16202E;
+  --bg: #F2F4F8;
+  --surface: #FFFFFF;
+  --surface-2: #F5F7FB;
+  --surface-sheen: rgba(255, 255, 255, 0);
+  --edge-light: rgba(255, 255, 255, 1);
+  --ink: #0E1626;
+  --slate: #56627C;
+  --rule: rgba(20, 35, 70, 0.09);
+  --rule-strong: rgba(20, 35, 70, 0.18);
+  --track: #DCE2EC;
+
+  --route: #2E55E6;
+  --route-deep: #1F3FC8;
+  --route-grad: linear-gradient(135deg, #5378FF 0%, #2E55E6 50%, #1F3BB8 100%);
+  --glow: rgba(46, 85, 230, 0.22);
+
+  --signal: #F2B532;
+  --gold-grad: linear-gradient(135deg, #FFE6A0 0%, #F5BE45 50%, #D38C1C 100%);
+  --signal-glow: rgba(232, 165, 40, 0.35);
+  --signal-ink: #1F1606;
+  --silver-grad: linear-gradient(135deg, #FFFFFF 0%, #C9D1DF 55%, #8F9AB0 100%);
+
+  --title-grad: linear-gradient(180deg, #0E1626 30%, #3A4766 100%);
+  --contact-grad:
+    radial-gradient(60% 90% at 85% 10%, rgba(255, 207, 92, 0.25), transparent 60%),
+    linear-gradient(135deg, #3B5CF0 0%, #2640C4 45%, #18136A 100%);
+
+  --shadow-1: 0 1px 2px rgba(16, 30, 60, 0.06), 0 12px 28px -16px rgba(16, 30, 60, 0.22);
+  --shadow-2: 0 2px 4px rgba(16, 30, 60, 0.06), 0 30px 60px -24px rgba(16, 30, 60, 0.32);
+  --ambient-1: rgba(46, 85, 230, 0.10);
+  --ambient-2: rgba(242, 170, 60, 0.10);
+  --grain-opacity: 0.035;
+
   --tile: #FFFFFF;
-  --nav-bg: rgba(233, 236, 239, 0.85);
+  --nav-bg: rgba(242, 244, 248, 0.7);
   color-scheme: light;
 }
 
@@ -42,5 +85,6 @@
   --gutter: clamp(16px, 5vw, 64px);
   --max: 1120px;
   --nav-h: 64px;
-  --radius: 8px;
+  --radius: 14px;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
