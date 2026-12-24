@@ -26,9 +26,14 @@
   text-align: center;
 }
 
+.skill {
+  transition: translate 0.3s var(--ease-out), box-shadow 0.3s, border-color 0.25s;
+}
+
 .skill:hover {
-  border-color: var(--route);
-  box-shadow: 0 0 14px var(--glow);
+  translate: 0 -3px;
+  border-color: var(--rule-strong);
+  box-shadow: inset 0 1px 0 var(--edge-light), var(--shadow-2), 0 0 24px -8px var(--glow);
 }
 
 .icon {
@@ -37,7 +42,8 @@
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: var(--tile);
+  background: radial-gradient(circle at 35% 30%, #FFFFFF, var(--tile) 70%);
+  box-shadow: inset 0 -3px 6px rgba(20, 35, 70, 0.08), 0 0 0 1px var(--rule), 0 8px 18px -10px rgba(0, 0, 0, 0.45);
 }
 
 .icon img {

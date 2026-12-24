@@ -22,8 +22,8 @@
 
 .line::after {
   height: calc((100% - 48px) * var(--progress));
-  background: var(--route);
-  box-shadow: 0 0 18px var(--glow);
+  background: linear-gradient(180deg, var(--signal) 0, var(--route) 90px, var(--route-deep) 100%);
+  box-shadow: 0 0 20px var(--glow);
 }
 
 .station {
@@ -56,9 +56,9 @@
 
 /* "You are here": the current company */
 .current.lit::before {
-  background: var(--signal);
+  background: var(--gold-grad);
   border-color: var(--ink);
-  box-shadow: 0 0 22px var(--signal-glow);
+  box-shadow: 0 0 0 6px color-mix(in srgb, var(--signal) 16%, transparent), 0 0 26px var(--signal-glow);
 }
 
 .company {
@@ -72,8 +72,10 @@
   height: 52px;
   flex-shrink: 0;
   object-fit: contain;
-  border-radius: 10px;
+  padding: 4px;
+  border-radius: 14px;
   background: #fff;
+  box-shadow: 0 0 0 1px var(--rule-strong), 0 10px 24px -12px rgba(0, 0, 0, 0.5);
 }
 
 .company h3 {
@@ -103,8 +105,14 @@
   padding: 16px 20px 14px;
 }
 
+.role {
+  transition: translate 0.35s var(--ease-out), box-shadow 0.35s, border-color 0.25s;
+}
+
 .role:hover {
-  border-color: var(--route);
+  translate: 4px 0;
+  border-color: var(--rule-strong);
+  box-shadow: inset 3px 0 0 var(--route), inset 0 1px 0 var(--edge-light), var(--shadow-2);
 }
 
 .roleTitle {
